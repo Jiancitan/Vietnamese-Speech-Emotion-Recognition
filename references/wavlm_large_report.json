@@ -1,0 +1,149 @@
+{
+  "model": "microsoft/wavlm-large",
+  "params_M": 315.6,
+  "val_best_macro_f1": 0.6616,
+  "history": [
+    {
+      "epoch": 0,
+      "loss": 1.3934,
+      "acc": 0.5621,
+      "macro_f1": 0.5399,
+      "ua": 0.5721
+    },
+    {
+      "epoch": 1,
+      "loss": 1.1069,
+      "acc": 0.6366,
+      "macro_f1": 0.61,
+      "ua": 0.629
+    },
+    {
+      "epoch": 2,
+      "loss": 1.0458,
+      "acc": 0.6693,
+      "macro_f1": 0.6608,
+      "ua": 0.6613
+    },
+    {
+      "epoch": 3,
+      "loss": 0.996,
+      "acc": 0.6553,
+      "macro_f1": 0.652,
+      "ua": 0.6539
+    },
+    {
+      "epoch": 4,
+      "loss": 0.9577,
+      "acc": 0.6491,
+      "macro_f1": 0.6357,
+      "ua": 0.6404
+    },
+    {
+      "epoch": 5,
+      "loss": 0.9299,
+      "acc": 0.6817,
+      "macro_f1": 0.6616,
+      "ua": 0.6714
+    },
+    {
+      "epoch": 6,
+      "loss": 0.9091,
+      "acc": 0.6599,
+      "macro_f1": 0.6457,
+      "ua": 0.6524
+    },
+    {
+      "epoch": 7,
+      "loss": 0.8999,
+      "acc": 0.6599,
+      "macro_f1": 0.6449,
+      "ua": 0.6524
+    }
+  ],
+  "test": {
+    "acc": 0.6767,
+    "macro_f1": 0.6643,
+    "ua": 0.6665,
+    "per_class": {
+      "angry": {
+        "precision": 0.8691,
+        "recall": 0.8259,
+        "f1": 0.8469,
+        "support": 201
+      },
+      "happy": {
+        "precision": 0.7864,
+        "recall": 0.81,
+        "f1": 0.798,
+        "support": 200
+      },
+      "sad": {
+        "precision": 0.6425,
+        "recall": 0.6561,
+        "f1": 0.6492,
+        "support": 189
+      },
+      "fear": {
+        "precision": 0.4412,
+        "recall": 0.3529,
+        "f1": 0.3922,
+        "support": 170
+      },
+      "neutral": {
+        "precision": 0.59,
+        "recall": 0.6878,
+        "f1": 0.6351,
+        "support": 205
+      }
+    },
+    "cm": [
+      [
+        166,
+        6,
+        2,
+        13,
+        14
+      ],
+      [
+        3,
+        162,
+        1,
+        8,
+        26
+      ],
+      [
+        4,
+        8,
+        124,
+        34,
+        19
+      ],
+      [
+        12,
+        9,
+        50,
+        60,
+        39
+      ],
+      [
+        6,
+        21,
+        16,
+        21,
+        141
+      ]
+    ],
+    "cm_labels": [
+      "angry",
+      "happy",
+      "sad",
+      "fear",
+      "neutral"
+    ]
+  },
+  "n": {
+    "train": 4818,
+    "val": 644,
+    "test": 965
+  }
+}

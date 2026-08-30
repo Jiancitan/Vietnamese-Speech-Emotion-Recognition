@@ -1,0 +1,5 @@
+torch==2.8.0
+torchaudio==2.8.0
+soundfile==0.14.0
+streamlit==1.62.0
+matplotlib==3.8.2

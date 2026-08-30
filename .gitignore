@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Secrets / environment
+.env
+.env.*
+
+# IDE / editor metadata
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# Local tool config (Claude Code dev-server launcher; not needed to run the project)
+.claude/
+
+# Large / not-needed-for-this-demo model checkpoints -- see README / audit notes.
+# lightcnn_model.pt is intentionally NOT ignored (small, self-trained, required to run the demo).
+models/wavlm_large_model.pt
+models/speechformerpp_model.pt
