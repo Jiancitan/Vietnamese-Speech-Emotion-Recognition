@@ -151,5 +151,5 @@ Fine-Tuning."*
 - **Supervisor:** Nguyen Quoc Trung
 - **Institution:** FPT University
 
-This demo repository is a NAB WeCamp 2026 portfolio rebuild: inference
+This repository is an independent portfolio rebuild: inference
 packaging and productization of an already-trained model, not new research.
